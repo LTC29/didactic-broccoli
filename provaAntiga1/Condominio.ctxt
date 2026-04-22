@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=Condominio
+comment1.params=
+comment1.target=Condominio()
+comment10.params=mesAno
+comment10.target=double\ valorInadimplente(int)
+comment2.params=mesAno
+comment2.target=double\ valorCondominio(int)
+comment3.params=mesAno
+comment3.target=double\ SomaDespesas(int)
+comment4.params=
+comment4.target=double\ TotalImoveis()
+comment5.params=imovel\ mesAno
+comment5.target=void\ pagarCondominio(Imovel,\ int)
+comment6.params=mesAno
+comment6.target=java.lang.String\ relatorio(int)
+comment7.params=mesAno
+comment7.target=int\ totalImoveisPagos(int)
+comment8.params=mesAno
+comment8.target=int\ totalImoveisNaoPagos(int)
+comment9.params=mesAno
+comment9.target=double\ valorArrecadado(int)
+numComments=11
